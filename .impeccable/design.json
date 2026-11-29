@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T12:00:00Z",
+  "title": "Design System: Italo Butinholi Mendes, portfolio",
+  "extensions": {
+    "colorMeta": {
+      "accent": { "role": "primary", "displayName": "Status Green", "canonical": "#3ddc97", "tonalRamp": ["#052016", "#0b3d29", "#136444", "#1d9363", "#3ddc97", "#6be8b2", "#a3f2cf", "#dbfbec"] },
+      "accent-strong": { "role": "primary", "displayName": "Bright Status Green", "canonical": "#6be8b2", "tonalRamp": ["#052016", "#0b3d29", "#136444", "#1d9363", "#3ddc97", "#6be8b2", "#a3f2cf", "#dbfbec"] },
+      "accent-ink": { "role": "primary", "displayName": "Deep Forest Ink", "canonical": "#052016", "tonalRamp": ["#052016", "#0b3d29", "#136444", "#1d9363", "#3ddc97", "#6be8b2", "#a3f2cf", "#dbfbec"] },
+      "ink-950": { "role": "neutral", "displayName": "Night Ink", "canonical": "#0a111f", "tonalRamp": ["#0a111f", "#0f1829", "#131e33", "#18253d", "#233250", "#2f4166", "#8191ab", "#e8edf5"] },
+      "ink-900": { "role": "neutral", "displayName": "Slate Panel", "canonical": "#0f1829", "tonalRamp": ["#0a111f", "#0f1829", "#131e33", "#18253d", "#233250", "#2f4166", "#8191ab", "#e8edf5"] },
+      "ink-850": { "role": "neutral", "displayName": "Slate Hover", "canonical": "#131e33", "tonalRamp": ["#0a111f", "#0f1829", "#131e33", "#18253d", "#233250", "#2f4166", "#8191ab", "#e8edf5"] },
+      "ink-800": { "role": "neutral", "displayName": "Slate Note", "canonical": "#18253d", "tonalRamp": ["#0a111f", "#0f1829", "#131e33", "#18253d", "#233250", "#2f4166", "#8191ab", "#e8edf5"] },
+      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#233250", "tonalRamp": ["#0a111f", "#0f1829", "#131e33", "#18253d", "#233250", "#2f4166", "#8191ab", "#e8edf5"] },
+      "line-strong": { "role": "neutral", "displayName": "Strong Hairline", "canonical": "#2f4166", "tonalRamp": ["#0a111f", "#0f1829", "#131e33", "#18253d", "#233250", "#2f4166", "#8191ab", "#e8edf5"] },
+      "fg": { "role": "neutral", "displayName": "Cool Paper", "canonical": "#e8edf5", "tonalRamp": ["#0a111f", "#18253d", "#2f4166", "#5a6a85", "#8191ab", "#a3b0c4", "#c8d1de", "#e8edf5"] },
+      "muted": { "role": "neutral", "displayName": "Slate Text", "canonical": "#a3b0c4", "tonalRamp": ["#0a111f", "#18253d", "#2f4166", "#5a6a85", "#8191ab", "#a3b0c4", "#c8d1de", "#e8edf5"] },
+      "subtle": { "role": "neutral", "displayName": "Dim Slate", "canonical": "#8191ab", "tonalRamp": ["#0a111f", "#18253d", "#2f4166", "#5a6a85", "#8191ab", "#a3b0c4", "#c8d1de", "#e8edf5"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name in the hero only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles; 2.25rem below 640px, 3rem above." },
+      "title": { "displayName": "Title", "purpose": "Company and project names; smaller steps for sub-blocks." },
+      "role-line": { "displayName": "Role line", "purpose": "Job title under the hero name, in Status Green." },
+      "lead": { "displayName": "Lead", "purpose": "Hero sentence and About paragraphs." },
+      "body": { "displayName": "Body", "purpose": "Base reading size on body." },
+      "label": { "displayName": "Label", "purpose": "Spec-sheet and form labels." },
+      "data": { "displayName": "Data", "purpose": "Employment periods and other dates; tabular figures." }
+    },
+    "shadows": [
+      { "name": "overlap-drop", "value": "0 24px 48px -20px rgba(0,0,0,0.7)", "purpose": "Only under a surface that overlaps another (the spec sheet over the headshot)." },
+      { "name": "action-glow", "value": "0 8px 24px -12px rgba(61,220,151,0.55)", "purpose": "Faint green glow under the primary link button." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The site's one easing curve for entrances, settles and the project image zoom." },
+      { "name": "hero-entrance", "value": "stagger 0.08s, delay 0.05s; each item opacity 0 to 1 and y 22px to 0 over 0.8s; photo column y 30px over 1s at 0.25s delay", "purpose": "The one orchestrated entrance, on load." },
+      { "name": "settle", "value": "y 24px (or given distance) to 0 over 0.9s, once, viewport margin -60px; no opacity change", "purpose": "Section and block reveal below the hero; content is never hidden." },
+      { "name": "task-settle", "value": "x -10px to 0 over 0.6s, 0.06s stagger per item", "purpose": "Timeline task lists settle in one by one." },
+      { "name": "timeline-fill", "value": "spring stiffness 120, damping 30 on scroll progress (start 75% to end 60%); dot colour 500ms", "purpose": "Green line fills the timeline track; dots light as it reaches them." },
+      { "name": "state-transition", "value": "200ms ease-out on color, background, border, transform", "purpose": "Hover and press on buttons, links, tiles." },
+      { "name": "image-zoom", "value": "scale 1.025 over 700ms ease-out-expo", "purpose": "Project screenshot on card hover." },
+      { "name": "reduced-motion", "value": "MotionConfig reducedMotion=\"user\" plus motion-reduce variants", "purpose": "Every movement, ping and zoom is disabled when the user asks." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action, such as Chamar no WhatsApp.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"/></svg><span>Chamar no WhatsApp</span></a>",
+      "css": ".ds-btn { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 10px; border-radius: 8px; padding: 12px 20px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 1rem; font-weight: 600; text-decoration: none; transition: background-color 200ms ease-out, border-color 200ms ease-out, transform 200ms ease-out; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid var(--color-accent, #3ddc97); outline-offset: 3px; } .ds-btn-primary { background: var(--color-accent, #3ddc97); color: var(--color-accent-ink, #052016); box-shadow: 0 8px 24px -12px rgba(61,220,151,0.55); } .ds-btn-primary:hover { background: var(--color-accent-strong, #6be8b2); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "The second action, such as Baixar currículo.",
+      "html": "<a class=\"ds-btn2\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"M7 10l5 5 5-5\"/><path d=\"M12 15V3\"/></svg><span>Baixar currículo</span></a>",
+      "css": ".ds-btn2 { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 10px; border-radius: 8px; padding: 12px 20px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 1rem; font-weight: 600; text-decoration: none; background: transparent; color: var(--color-fg, #e8edf5); border: 1px solid var(--color-line-strong, #2f4166); transition: background-color 200ms ease-out, border-color 200ms ease-out, transform 200ms ease-out; } .ds-btn2:hover { border-color: rgba(232,237,245,0.6); background: var(--color-ink-850, #131e33); } .ds-btn2:active { transform: translateY(1px); } .ds-btn2:focus-visible { outline: 2px solid var(--color-accent, #3ddc97); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field on the Slate form panel.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-nome\">Nome</label><input class=\"ds-input\" id=\"ds-nome\" type=\"text\" placeholder=\"Seu nome\"></div>",
+      "css": ".ds-field { padding: 24px; background: var(--color-ink-900, #0f1829); border: 1px solid var(--color-line, #233250); border-radius: 16px; } .ds-field-label { font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 0.95rem; font-weight: 600; color: var(--color-fg, #e8edf5); } .ds-input { margin-top: 8px; display: block; width: 100%; border-radius: 8px; border: 1px solid var(--color-line-strong, #2f4166); background: var(--color-ink-950, #0a111f); padding: 12px 16px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 1rem; color: var(--color-fg, #e8edf5); caret-color: var(--color-accent, #3ddc97); transition: border-color 200ms; } .ds-input::placeholder { color: var(--color-subtle, #8191ab); } .ds-input:hover { border-color: var(--color-subtle, #8191ab); } .ds-input:focus { outline: none; border-color: var(--color-accent, #3ddc97); box-shadow: 0 0 0 2px rgba(61,220,151,0.3); }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Fixed header after scroll; the section in view is green.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-mark\" href=\"#\">Italo Mendes</a><ul class=\"ds-nav-list\"><li><a class=\"ds-nav-link\" href=\"#\">Sobre</a></li><li><a class=\"ds-nav-link\" href=\"#\" aria-current=\"true\">Experiência</a></li><li><a class=\"ds-nav-link\" href=\"#\">Projetos</a></li><li><a class=\"ds-nav-link\" href=\"#\">Contato</a></li></ul></nav>",
+      "css": ".ds-nav { display: flex; height: 64px; align-items: center; justify-content: space-between; padding: 0 20px; background: var(--color-ink-950, #0a111f); border-bottom: 1px solid var(--color-line, #233250); } .ds-nav-mark { font-family: var(--font-display, 'Bricolage Grotesque Variable', sans-serif); font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; color: var(--color-fg, #e8edf5); text-decoration: none; } .ds-nav-list { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; } .ds-nav-link { display: block; border-radius: 6px; padding: 8px 12px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 0.95rem; font-weight: 500; color: var(--color-muted, #a3b0c4); text-decoration: none; transition: color 200ms; } .ds-nav-link:hover { color: var(--color-fg, #e8edf5); } .ds-nav-link[aria-current] { color: var(--color-accent, #3ddc97); } .ds-nav-link:focus-visible { outline: 2px solid var(--color-accent, #3ddc97); outline-offset: 3px; }"
+    },
+    {
+      "name": "Skill Chip and Project Tags",
+      "kind": "chip",
+      "refersTo": "skill-chip",
+      "description": "Filled skill chips, outlined project tags, and the filled note tag.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chip\">Active Directory</span><span class=\"ds-chip\">Redes TCP/IP</span><span class=\"ds-tag\">Python</span><span class=\"ds-tag\">Automação</span><span class=\"ds-note\">Gerou um produto</span></div>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 10px; } .ds-chip { border-radius: 8px; border: 1px solid var(--color-line, #233250); background: var(--color-ink-900, #0f1829); padding: 8px 14px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 1rem; line-height: 1.375; color: var(--color-fg, #e8edf5); } .ds-tag { border-radius: 6px; border: 1px solid var(--color-line, #233250); padding: 4px 10px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 0.85rem; font-weight: 500; color: var(--color-muted, #a3b0c4); } .ds-note { border-radius: 6px; background: var(--color-ink-800, #18253d); padding: 4px 10px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 0.85rem; font-weight: 500; color: var(--color-fg, #e8edf5); }"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "Availability and location at the top of the hero, with a live green dot.",
+      "html": "<p class=\"ds-pill\"><span class=\"ds-pill-dot\" aria-hidden=\"true\"></span><span class=\"ds-pill-main\">Disponível para vagas</span><span class=\"ds-pill-sep\" aria-hidden=\"true\">·</span><span>Juiz de Fora, MG</span></p>",
+      "css": ".ds-pill { display: inline-flex; align-items: center; gap: 10px; margin: 0; border-radius: 9999px; border: 1px solid var(--color-line, #233250); background: var(--color-ink-900, #0f1829); padding: 6px 16px 6px 12px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 0.9rem; font-weight: 500; color: var(--color-muted, #a3b0c4); } .ds-pill-dot { position: relative; width: 10px; height: 10px; border-radius: 9999px; background: var(--color-accent, #3ddc97); } .ds-pill-dot::after { content: ''; position: absolute; inset: 0; border-radius: 9999px; background: var(--color-accent, #3ddc97); opacity: 0.6; animation: ds-ping 1s cubic-bezier(0,0,0.2,1) infinite; } @keyframes ds-ping { 75%, 100% { transform: scale(2); opacity: 0; } } @media (prefers-reduced-motion: reduce) { .ds-pill-dot::after { animation: none; } } .ds-pill-main { color: var(--color-fg, #e8edf5); } .ds-pill-sep { color: var(--color-line-strong, #2f4166); }"
+    },
+    {
+      "name": "Spec Sheet",
+      "kind": "card",
+      "refersTo": "spec-sheet",
+      "description": "Signature datasheet card; label column, value column, hairline rows.",
+      "html": "<dl class=\"ds-spec\"><div class=\"ds-spec-row\"><dt>Função</dt><dd>Técnico de suporte de TI</dd></div><div class=\"ds-spec-row\"><dt>Experiência</dt><dd>3 anos na Web Certificados</dd></div><div class=\"ds-spec-row\"><dt>Ferramentas</dt><dd>TIFLUX, AnyDesk, Windows</dd></div><div class=\"ds-spec-row\"><dt>Status</dt><dd class=\"ds-spec-status\">Disponível</dd></div></dl>",
+      "css": ".ds-spec { margin: 0; border-radius: 12px; border: 1px solid var(--color-line-strong, #2f4166); background: rgba(15,24,41,0.95); padding: 20px; box-shadow: 0 24px 48px -20px rgba(0,0,0,0.7); font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); } .ds-spec-row { display: grid; grid-template-columns: 6.25rem 1fr; gap: 12px; padding: 10px 0; } .ds-spec-row + .ds-spec-row { border-top: 1px solid var(--color-line, #233250); } .ds-spec dt { font-size: 0.875rem; line-height: 1.5rem; font-weight: 500; color: var(--color-subtle, #8191ab); } .ds-spec dd { margin: 0; font-size: 0.95rem; line-height: 1.5rem; color: var(--color-fg, #e8edf5); } .ds-spec .ds-spec-status { font-weight: 600; color: var(--color-accent, #3ddc97); }"
+    },
+    {
+      "name": "Timeline Entry",
+      "kind": "custom",
+      "description": "Signature career timeline: hairline track, green fill, lit dot, mono period, green checks.",
+      "html": "<ol class=\"ds-tl\"><li class=\"ds-tl-item\"><span class=\"ds-tl-dot is-reached\" aria-hidden=\"true\"></span><div class=\"ds-tl-head\"><h3 class=\"ds-tl-company\">Web Certificados</h3><p class=\"ds-tl-period\">nov 2023 – atual</p></div><p class=\"ds-tl-role\">Técnico de suporte</p><ul class=\"ds-tl-tasks\"><li><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span>Atendimento por telefone e acesso remoto</span></li><li><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg><span>Chamados e SLA no TIFLUX</span></li></ul></li></ol>",
+      "css": ".ds-tl { position: relative; margin: 0 0 0 6px; padding: 0; list-style: none; } .ds-tl::before { content: ''; position: absolute; top: 8px; bottom: 8px; left: 0; width: 1px; background: var(--color-accent, #3ddc97); } .ds-tl-item { position: relative; padding-left: 32px; } .ds-tl-dot { position: absolute; top: 10px; left: -5px; width: 11px; height: 11px; box-sizing: border-box; border-radius: 9999px; border: 2px solid var(--color-line-strong, #2f4166); background: var(--color-ink-950, #0a111f); transition: background-color 500ms, border-color 500ms; } .ds-tl-dot.is-reached { border-color: var(--color-accent, #3ddc97); background: var(--color-accent, #3ddc97); } .ds-tl-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; } .ds-tl-company { margin: 0; font-family: var(--font-display, 'Bricolage Grotesque Variable', sans-serif); font-size: 1.75rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.02em; color: var(--color-fg, #e8edf5); } .ds-tl-period { margin: 0; font-family: var(--font-mono, 'JetBrains Mono Variable', monospace); font-size: 0.85rem; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; color: var(--color-subtle, #8191ab); } .ds-tl-role { margin: 6px 0 0; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 1.125rem; font-weight: 500; color: var(--color-accent, #3ddc97); } .ds-tl-tasks { margin: 24px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; } .ds-tl-tasks li { display: flex; gap: 12px; font-family: var(--font-sans, 'Hanken Grotesk Variable', sans-serif); font-size: 1.0625rem; line-height: 1.625; color: var(--color-muted, #a3b0c4); } .ds-tl-tasks svg { margin-top: 4px; flex-shrink: 0; color: var(--color-accent, #3ddc97); }"
+    },
+    {
+      "name": "Project Frame",
+      "kind": "card",
+      "description": "Screenshot frame of a featured project; border turns green and the image zooms on hover.",
+      "html": "<a class=\"ds-proj\" href=\"#\"><div class=\"ds-proj-frame\"><div class=\"ds-proj-img\"></div></div><span class=\"ds-proj-title\">Street Security</span></a>",
+      "css": ".ds-proj { display: block; text-decoration: none; } .ds-proj-frame { overflow: hidden; border-radius: 12px; border: 1px solid var(--color-line, #233250); background: var(--color-ink-900, #0f1829); transition: border-color 300ms; } .ds-proj-img { aspect-ratio: 1200 / 635; background: linear-gradient(160deg, var(--color-ink-800, #18253d), var(--color-ink-950, #0a111f)); transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-proj:hover .ds-proj-frame, .ds-proj:focus-visible .ds-proj-frame { border-color: rgba(61,220,151,0.5); } .ds-proj:hover .ds-proj-img { transform: scale(1.025); } .ds-proj:focus-visible { outline: 2px solid var(--color-accent, #3ddc97); outline-offset: 3px; border-radius: 12px; } @media (prefers-reduced-motion: reduce) { .ds-proj-img { transition: none; } .ds-proj:hover .ds-proj-img { transform: none; } } .ds-proj-title { display: block; margin-top: 20px; font-family: var(--font-display, 'Bricolage Grotesque Variable', sans-serif); font-size: 1.875rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.02em; color: var(--color-fg, #e8edf5); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Service Record",
+    "overview": "The site reads like a well-kept technician's record: an ink-navy ground, slate panels ruled by hairlines, and facts set as data. It is the dark developer-portfolio format recruiters already know, held to a high craft bar and fused with two devices of its own, a spec sheet (label and value rows) and a career timeline whose line fills with green as it is read. Density is calm: one wide 72rem column, generous section spacing, and lists divided by rules rather than boxed into cards.\n\nThe palette is cold and quiet so that a single green can carry meaning. That green is the \"disponível\" status color; everywhere it appears it means \"available, done, or go\": the live status dot, the primary action, links, the active nav item, check marks on completed tasks, and the reached points of the timeline. Type does the hierarchy work. Bricolage Grotesque is heavy and tightly tracked for names and headings, Hanken Grotesk carries everything readable, and JetBrains Mono is kept for dates.\n\nMotion is one orchestrated hero entrance, then each block settles a few pixels into place once as it scrolls in. Content never starts invisible below the hero, and `MotionConfig reducedMotion=\"user\"` plus `motion-reduce` variants turn movement off for anyone who asks.",
+    "keyCharacteristics": [
+      "Ink-navy ground (never pure black), slate surfaces, hairline borders.",
+      "One living color, the status green, with a fixed meaning.",
+      "Heavy, tight grotesque display over a readable grotesque body; mono only for dates.",
+      "Rows and rules (definition lists, divided lists) instead of card grids.",
+      "Settle-once motion; fully disabled under reduced motion."
+    ],
+    "rules": [
+      { "name": "The One Signal Rule", "body": "Status Green is the only saturated color, and it always means available, done, or act. A new accent hue needs a system change, not a component decision.", "section": "colors" },
+      { "name": "The No Pure Black Rule", "body": "The darkest value is Night Ink. Shadows and grounds never go to `#000` as a surface color.", "section": "colors" },
+      { "name": "The Heavy Name Rule", "body": "Display and section headings are 800 with tracking at -0.03em or tighter. Lighter display weights read as a different site.", "section": "typography" },
+      { "name": "The Mono Means Data Rule", "body": "JetBrains Mono is for dates and machine-like values only, never for headings, labels or prose.", "section": "typography" },
+      { "name": "The Hairline First Rule", "body": "Separate surfaces with a `line` or `line-strong` border and a tonal step. Reach for a shadow only when one surface overlaps another.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** keep every ground and surface on the ink scale (`ink-950` to `ink-800`) and separate surfaces with a 1px `line` or `line-strong` border.",
+      "**Do** spend Status Green only where it means available, done, or act: the primary action, links, the active state, status, completed checks and the reached timeline.",
+      "**Do** set names and section titles in Bricolage Grotesque at 800 with -0.03em tracking or tighter.",
+      "**Do** present facts as rows: label left, value right, hairline between, as the spec sheet and Competências do.",
+      "**Do** make below-the-hero motion a one-time settle (translate only, 0.9s, `cubic-bezier(0.16, 1, 0.3, 1)`) so content is visible even if animation never runs, and give every movement a reduced-motion off switch.",
+      "**Do** keep interactive targets at 44px or more and buttons at 48px."
+    ],
+    "donts": [
+      "**Don't** use pure black or a second saturated hue for surfaces or accents.",
+      "**Don't** separate surfaces with shadows; the overlap drop is only for one surface lying over another.",
+      "**Don't** box content into grids of service or feature cards; use divided rows and the 12-column splits.",
+      "**Don't** use a stock hero photograph or a centered headline over an image.",
+      "**Don't** set headings, labels or prose in JetBrains Mono.",
+      "**Don't** fill large areas with Status Green; beyond the primary button its largest use is a 7% tint."
+    ]
+  }
+}

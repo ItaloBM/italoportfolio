@@ -1,0 +1,107 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+Vite + React + TypeScript + Tailwind CSS + Framer Motion, chosen by the owner (open to a justified alternative). Hosted on Netlify (current site: https://italobm-portfolio.netlify.app). The rebuild replaces the old static HTML/CSS/Bootstrap site in this repository. Project data (projects, experience) lives in plain data files such as `projects.ts` so the owner can add or remove entries without touching components.
+
+## Users
+
+Primary: recruiters and hiring managers for IT support and infrastructure roles (help desk, suporte técnico N1/N2, infraestrutura), mostly in Brazil, often in Juiz de Fora (MG) and the region or remote/hybrid. They arrive from a LinkedIn profile, a CV link, or a job application, frequently on a phone, and decide in well under a minute whether to call him for an interview.
+
+Secondary: small businesses looking for IT support or a simple website, and classmates or peers who find him through GitHub.
+
+## Product Purpose
+
+The personal portfolio of Italo Butinholi Mendes. Its job is to get him interviewed for an IT support/infrastructure position. Success: a recruiter understands within one screen that he is an IT support technician with real work experience, sees proof, and contacts him (WhatsApp, form, or CV download).
+
+## Positioning
+
+A support technician who also codes. Three years of hands-on support (customers, digital certificates, internal IT) plus the habit of automating what slows people down: an automation he built became a product the company sold. Most support candidates cannot show that; most developer portfolios do not show support work.
+
+## Operating Context
+
+Facts about Italo:
+- From Juiz de Fora (MG), Brazil. Portuguese-speaking audience; the site is in Brazilian Portuguese.
+- Web Certificados: IT support intern, then hired as IT support technician, Nov/2023 to Nov/2026.
+  - Customer support.
+  - Digital certificates: issuing, installing and configuring certificates, tokens and drivers.
+  - Internal support: the company's machines, printers, network and accounts.
+  - Internal automation and systems: the lead-extraction automation, and a stock system for the finance team (GitHub: Project-Financial-Stock).
+- Tools he really uses: Windows (installation, formatting, maintenance), networks, remote access tools, and the TIFLUX ticketing system with SLAs.
+- Also provides IT services for Luma Tech (an IT support, networks and servers company in Juiz de Fora), and built its website, lumatech.dev.br, as a freelancer.
+- Studying Software Engineering at UniAcademia, expected to finish Dec/2027.
+- Also develops front end and back end, but his professional focus now is support/infra.
+
+CV facts supplied by the owner on 2026-11-29 (`public/curriculo-italo-butinholi-mendes.pdf`):
+- Web Certificados timeline:
+  - Intern Nov/2023 – Sep/2025: help desk N1/N2, equipment setup and formatting, software and printer installation, SOPs.
+  - IT Support Technician / responsible for IT management Oct/2025 – Nov/2026: help desk N1/N2 (AnyDesk, TeamViewer), maintenance, LAN/Wi-Fi, Windows and Linux, VoIP/PABX, Active Directory, access control, security policies, backup and restore, the lead tool in Python, internal web systems and Python/SQL scripts, and user training plus SOPs.
+- Luma Tech: freelance front-end developer, Sep–Oct/2026, React + TypeScript site. The owner also says he provides IT services there.
+- Education:
+  - Software Engineering at UniAcademia (Dec/2027).
+  - Técnico em Informática (Pronatec, E.E. Professor Botelho Reis).
+  - Técnico em Mecânica (IF Sudeste MG, Aug/2019).
+- Courses:
+  - Sankhya ERP consultant (in progress).
+  - Cisco Intro to Cybersecurity (Mar/2026).
+  - AWS Educate Compute (May/2025).
+  - Microsoft/LinkedIn Cybersecurity (Apr/2025).
+  - LinkedIn Learning Docker + Git (Mar/2025).
+  - Codi Academy web (2024).
+  - AZ-204 was not completed, so it is left out.
+- Wants on-site or hybrid work in Juiz de Fora, or remote; can start immediately.
+- The finance stock system was built together with Davi. In the selection-process system (coursework) he did the Figma prototype and the front end.
+
+## Capabilities and Constraints
+
+- Contact channels to show:
+  - WhatsApp, +55 32 98434-6776.
+  - CV download (PDF). The CV itself contains his email and phone.
+  - A contact form delivered by Netlify Forms.
+  - LinkedIn (linkedin.com/in/italo-butinholi-mendes) and GitHub (github.com/ItaloBM) links.
+  - No email address shown on the page.
+- Projects are data-driven and easy to add or remove.
+- Keep the existing Google Analytics tag (G-96GCX206QG) that the live site uses.
+- Undecided: the WhatsApp number, the CV file, whether to keep the current headshot, and any certifications or courses to list. Ask; never invent.
+
+## Brand Commitments
+
+The owner wants a site with personality that does not look like a template or like something generated by AI. The tone is professional and direct, in simple Portuguese, not self-deprecating, and with no buzzword copy.
+
+Standing preference, chosen on 2026-11-29 after three rounds of visual directions: the familiar category standard for a tech portfolio, executed with high craft.
+- The theme is dark.
+- It is enriched with a spec sheet (função, experiência, ferramentas, formação, status) and a career-history timeline.
+- The craft bar is brittanychiang.com.
+- Personality comes from finish, typography and real content, not from an unusual concept.
+
+## Evidence on Hand
+
+- Headshot: `images/about.jpg`.
+- Lead-extraction automation (Python): it queried CNPJ data and built lists of companies by segment for prospecting. Web Certificados sold the spreadsheets it generated as a product, not the tool itself. It is presented as an achievement inside the Web Certificados experience, with no link and without the name "Superleadpro", which the owner asked to drop because the product was discontinued.
+- Live projects:
+  - Luma Tech, https://lumatech.dev.br.
+  - Street Security, a site for reporting road problems in São João Nepomuceno, https://street-phi.vercel.app (screenshot: `images/StreetSecurity.png`).
+  - FURIA technical challenge, built with Lovable: PantherTalk (https://panthertalk.lovable.app) and FURIA Fan App (https://know-your-furia-verse.lovable.app). Shown as a single secondary item.
+- GitHub repositories that can be referenced:
+  - Project-Financial-Stock, the finance stock system for Web Certificados.
+  - Projeto-Pratico-Banco-de-Dados-Seguro, from database administration coursework.
+  - Az-204 DIO Bootcamp Microsoft.
+- Removed from the portfolio: the GTA V tribute, and all the clone exercises (YouTube, Netflix, Google, Twitter, Shopify, Dino, Snake, ChronoTime).
+- Never invent: metrics or results for the lead automation, certifications, employers, testimonials, client names, or a public email address.
+
+## Product Principles
+
+1. Support/infra first: every section answers "would a support recruiter call him?"
+2. Prove, don't claim: real employer, real dates, real tasks, real projects. Nothing is decorated filler.
+3. One contact step from anywhere: WhatsApp and the CV are always within reach.
+4. Easy to maintain: content lives in data files the owner edits himself.
+
+## Accessibility & Inclusion
+
+WCAG 2.1 AA: contrast, full keyboard navigation, visible focus, alt text on every content image, `lang="pt-BR"`, and respect for reduced motion. Recruiters often open it on a phone, so it is designed mobile-first.
