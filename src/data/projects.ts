@@ -31,6 +31,18 @@ export const featuredProjects: Project[] = [
     },
   },
   {
+    title: "Energia JF",
+    description:
+      "Site de uma empresa de energia solar por assinatura de Juiz de Fora, com simulador que calcula a economia na conta de luz, pré-cadastro e contato direto pelo WhatsApp.",
+    role: "Desenvolvimento do site (freelance)",
+    tags: ["React", "Tailwind CSS", "Landing page"],
+    url: "https://energiajf.com.br",
+    image: {
+      src: "/images/energiajf.webp",
+      alt: "Página inicial do site da Energia JF, com o título 'Reduza sua conta de luz' e um simulador de economia sobre foto de placas solares",
+    },
+  },
+  {
     title: "Street Security",
     description:
       "Site para moradores de São João Nepomuceno avisarem a prefeitura sobre buracos e problemas de pavimentação, agilizando o conserto das ruas.",
